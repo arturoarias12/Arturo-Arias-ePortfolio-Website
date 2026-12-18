@@ -492,7 +492,7 @@ Basic
 
 ### Contact
 
-Seeking full-time opportunities starting in late December 2026 or January 2027.
+Seeking full-time opportunities starting in February 2027 or thereafter.
 
 The fastest way to reach me is email, but I also check LinkedIn regularly.
 
@@ -530,7 +530,7 @@ Successfully completed the first year of the Master of Information Systems Manag
 
 Outside of class, I am building this portfolio, developing personal projects at the intersection of AI, data engineering, and analytics, and running small independent research experiments on topics I find genuinely interesting.
 
-I am actively seeking **full-time opportunities** in Data Science, Data Analytics, AI/ML, Business Intelligence, Software, or related fields, with availability starting in late December 2026 or January 2027. I am open to remote and in-person roles and willing to relocate for the right opportunity. Eligible to work in the United States under F-1 OPT.
+I am actively seeking **full-time opportunities** in Data Science, Data Analytics, AI/ML, Business Intelligence, Software, or related fields, with availability starting in February 2027 or thereafter. I am open to remote and in-person roles and willing to relocate for the right opportunity. Eligible to work in the United States under F-1 OPT.
 
 Last updated · August 2026
 
@@ -778,8 +778,6 @@ Tools and topics: HTML, CSS, JavaScript, Google Apps Script, GitHub Pages, Respo
 - [GitHub](https://github.com/arturoarias12)
 
 ### Real-Time Crypto Volatility Detection
-
-The catalog lists 2026; the case-study page lists 2025.
 
 [Case study](https://arturoarias.me/projects/crypto-volatility.html)
 
@@ -1262,7 +1260,7 @@ An end-to-end MLOps pipeline that ingests live Coinbase market data through Kafk
 
 Year
 
-2025
+2026
 
 Context/Client
 
@@ -1570,7 +1568,7 @@ An end-to-end ML pipeline, developed by a four-person team, for predicting count
 
 Year
 
-2025
+2026
 
 Context
 
